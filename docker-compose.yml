@@ -1,0 +1,7 @@
+services:
+  ros_bridge:
+    build: .
+    container_name: ros1_ros2_bridge
+    volumes:
+      - ./bags:/bags
+    tty: true
